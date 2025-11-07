@@ -1,0 +1,60 @@
+# ---- Python bytecode ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Virtual environments & local env files ----
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# ---- Jupyter / IPython ----
+.ipynb_checkpoints/
+
+# ---- OS cruft ----
+.DS_Store
+Thumbs.db
+
+# ---- Build / packaging ----
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Tool caches ----
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.dmypy.json
+.pyre/
+
+# ---- Coverage ----
+.coverage
+htmlcov/
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+*.swp
+
+# ---- Project outputs (keep datasets tracked) ----
+mnist_knn_outputs/
+*.npy
+metrics.json
+
+# If you prefer to ignore large dataset CSVs as well, uncomment:
+# MNIST_train.csv
+# MNIST_test.csv
+
+# ---- IDE settings ----
+.vscode/
+.idea/
+
+# ---- Archives ----
+*.tar
+*.tar.gz
+*.zip
+MNIST_train.csv
+MNIST_test.csv
