@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-MNIST KNN (simple & elegant): PCA + KNN
+MNIST KNN: PCA + KNN
 - Loads MNIST CSVs where column 'labels' is the target, and '0'..'783' are pixels.
 - Drops any 'index'/'Unnamed: 0' columns if present.
 - Binarizes not needed; we normalize to [0,1], reduce with PCA, then KNN.
